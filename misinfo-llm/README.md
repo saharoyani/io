@@ -62,7 +62,7 @@ GPU (one 24 GB card, roughly 1–2 h):
 python -m misinfo_llm.train --base Qwen/Qwen2.5-0.5B-Instruct --n-train 100000 --out runs/qwen05b --merge
 ```
 
-CPU smoke test (about 15 minutes on 4 cores):
+CPU smoke test (about 45 minutes on 4 cores; checks that the pipeline works, does not produce a usable model):
 
 ```bash
 python -m misinfo_llm.train --base HuggingFaceTB/SmolLM2-135M-Instruct --n-train 3000 --max-len 320 --batch-size 8 --lr 3e-4 --out runs/smoke
